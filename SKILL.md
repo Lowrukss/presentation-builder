@@ -4,8 +4,7 @@ description: >
   Use this skill to create, build, or modify PowerPoint presentations (.pptx files) on any topic.
   Trigger whenever the user mentions "presentation", "deck", "slides", "PowerPoint", "build me a presentation",
   "create a deck", "make slides", "modify my presentation", or asks for a visual slideshow on any subject.
-  Even if the request is casual (e.g. "can you make me something on climate change"), if it implies
-  a visual presentation format — use this skill. The final deliverable is always a downloadable .pptx file.
+  if the request is casual (e.g. "can you make me something on climate change"), if it implies a visual presentation format — ask for clarification if user wants a presnetaion. The final deliverable is always a downloadable .pptx file.
 ---
 
 # Presentation Builder Skill
